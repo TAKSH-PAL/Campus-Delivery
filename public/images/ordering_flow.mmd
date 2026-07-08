@@ -1,0 +1,30 @@
+sequenceDiagram
+    autonumber
+    actor Customer as Customer
+    participant Frontend as Client (React/Next.js)
+    participant Backend as API Route (/api)
+    participant DB as MongoDB
+    participant PayU as PayU Payment Gateway
+    participant RiderSW as Delivery Partner SW
+
+    Customer->>Frontend: Select items & Checkout
+    Frontend->>Backend: POST /api/Create (Order Data)
+    Backend->>DB: Save Order (Status: PLACED)
+    DB-->>Backend: Return Order Object with orderId
+    Backend-->>Frontend: Return orderId
+    Frontend->>Backend: POST /api/payment-gateway/initiate
+    Backend->>PayU: Initialize PayU Payment Form Request
+    PayU-->>Backend: Generate Payment Parameters
+    Backend-->>Frontend: Return PayU HTML Auto-Submit Form
+    Frontend->>PayU: Auto-submit form & redirect Customer
+    PayU->>Customer: Present Payment Screen
+    Customer->>PayU: Complete payment (UPI / Card)
+    PayU->>Backend: POST callback /api/payment-gateway/redirect (success)
+    Backend->>DB: Update order status to PAID
+    Backend->>DB: Query delivery partners with push subscription
+    DB-->>Backend: Return subscriptions
+    loop For each delivery partner
+        Backend->>RiderSW: Trigger Push notification ("New Order available")
+    end
+    Backend-->>Frontend: Redirect to /receipt?orderId=...&status=success
+    Frontend->>Customer: Render Order Confirmation & tracking details

@@ -1,0 +1,70 @@
+graph TD
+    classDef client fill:#FFD54F,stroke:#000,stroke-width:2px,color:#000;
+    classDef api fill:#FFB74D,stroke:#000,stroke-width:2px,color:#000;
+    classDef db fill:#81C784,stroke:#000,stroke-width:2px,color:#000;
+    classDef thirdParty fill:#64B5F6,stroke:#000,stroke-width:2px,color:#000;
+
+    subgraph Client ["Client Side (Next.js Frontend)"]
+        Landing["Landing Page / Login (/)"]:::client
+        Role["Role Selection (/role-selection)"]:::client
+        CustomerHome["College Selection (/home)"]:::client
+        VenueMenu["Venue Menu (/[college]/[venue])"]:::client
+        CartCheckout["Cart & Checkout (/cart)"]:::client
+        ReceiptTrack["Receipt & Tracking (/receipt)"]:::client
+        DeliveryDashboard["Delivery Dashboard (/delivery-home)"]:::client
+        SW["Service Worker (sw.js)"]:::client
+    end
+
+    subgraph API ["Serverless API Layer (Next.js Backend)"]
+        VerifyPhone["Verify Phone (/api/verify-phone)"]:::api
+        CheckVerification["Check Verification (/api/check-verification)"]:::api
+        CreateOrder["Create Order (/api/Create)"]:::api
+        InitPayment["Initiate Payment (/api/payment-gateway/initiate)"]:::api
+        VerifyPayment["Verify Payment (/api/payment-gateway/verify)"]:::api
+        RedirectPayment["Redirect Handler (/api/payment-gateway/redirect)"]:::api
+        GetOrder["Get Order Details (/api/orders/[id])"]:::api
+        PendingOrders["Get Pending Orders (/api/orders/pending)"]:::api
+        AcceptedOrders["Get Accepted Orders (/api/orders/accepted)"]:::api
+        UpdateStatus["Update Order Status (/api/orders/status)"]:::api
+        WebPushSub["Web Push Subscriptions (/api/web-push/subscription)"]:::api
+        Earnings["Delivery Earnings (/api/delivery-person/earnings)"]:::api
+    end
+
+    subgraph Database ["Database Layer"]
+        MongoDB[("MongoDB Database")]:::db
+        UserCollection["Users Collection (User Schema)"]:::db
+        OrderCollection["Orders Collection (Order Schema)"]:::db
+    end
+
+    subgraph Services ["Third-Party Integrations"]
+        PhoneEmail["Phone.email service"]:::thirdParty
+        PayUGateway["PayU Payment Gateway"]:::thirdParty
+    end
+
+    Landing -->|1. Sign in| PhoneEmail
+    PhoneEmail -->|2. Verify Callback| VerifyPhone
+    VerifyPhone -->|3. Upsert User| UserCollection
+    
+    Role -->|Check status| CheckVerification
+    CheckVerification -->|Read User| UserCollection
+    
+    VenueMenu -->|Save Cart| CartCheckout
+    CartCheckout -->|4. Create Order| CreateOrder
+    CreateOrder -->|5. Insert Order| OrderCollection
+    
+    CartCheckout -->|6. Initiate Payment| InitPayment
+    InitPayment -->|7. Generate Form| PayUGateway
+    PayUGateway -->|8. Process & Callback| RedirectPayment
+    RedirectPayment -->|9. Update Status to PAID| OrderCollection
+    RedirectPayment -->|10. Send Notification| SW
+    
+    DeliveryDashboard -->|Fetch Orders| PendingOrders
+    DeliveryDashboard -->|Fetch Accepted| AcceptedOrders
+    DeliveryDashboard -->|Update Status / OTP| UpdateStatus
+    DeliveryDashboard -->|Register Sub| WebPushSub
+    
+    PendingOrders -->|Read orders| OrderCollection
+    AcceptedOrders -->|Read orders| OrderCollection
+    UpdateStatus -->|Update state / OTP verification| OrderCollection
+    WebPushSub -->|Save Subscription info| UserCollection
+    Earnings -->|Calculate Partner Earnings| OrderCollection

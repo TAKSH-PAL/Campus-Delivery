@@ -1,0 +1,34 @@
+sequenceDiagram
+    autonumber
+    actor Customer as Customer
+    actor Rider as Delivery Partner
+    participant Frontend as Partner Dashboard
+    participant Backend as API Route (/api/orders/status)
+    participant DB as MongoDB
+    participant CustPage as Customer Receipt Page
+
+    Rider->>Frontend: Click "CONFIRM PICKED UP"
+    Frontend->>Backend: PUT /api/orders/status (status: PICKED_UP)
+    Backend->>Backend: Generate random 4-digit OTP
+    Backend->>DB: Update order status to PICKED_UP & save OTP
+    Backend-->>Frontend: Return success
+    CustPage->>Backend: Poll /api/orders/[id] (or Refresh Status)
+    Backend->>DB: Fetch order details
+    DB-->>Backend: Return Order with OTP
+    Backend-->>CustPage: Return Order Details (Status: PICKED_UP, OTP: XXXX)
+    CustPage->>Customer: Display OTP to Customer
+    Rider->>Customer: Arrives & requests OTP
+    Customer->>Rider: Provide OTP (XXXX)
+    Rider->>Frontend: Enter OTP & click "VERIFY & DELIVER"
+    Frontend->>Backend: PUT /api/orders/status (status: DELIVERED, otp: XXXX)
+    Backend->>DB: Fetch order
+    DB-->>Backend: Return Order Object
+    Backend->>Backend: Validate provided OTP matches DB OTP
+    alt OTP Matches
+        Backend->>DB: Update order status to DELIVERED
+        Backend-->>Frontend: Return success (Order Delivered)
+        Frontend->>Rider: Show "Delivery Completed"
+    else OTP Mismatch
+        Backend-->>Frontend: Return 400 (Invalid OTP)
+        Frontend->>Rider: Show "Error: Invalid OTP"
+    end

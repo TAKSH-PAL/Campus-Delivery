@@ -1,0 +1,3268 @@
+[
+  {
+    "id": "dtu",
+    "collegeName": "Delhi Technological University",
+    "venues": [
+      {
+        "id": "dtu-canteen",
+        "name": "Canteen",
+        "categories": [
+          "Snacks",
+          "Chinese",
+          "Breakfast (1)",
+          "Breakfast (2)",
+          "Drinks"
+        ],
+        "items": [
+          {
+            "id": 4,
+            "name": "Samosa",
+            "price": 10,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1601050638917-3d8bc611488c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 5,
+            "name": "Bread Pakoda",
+            "price": 20,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 6,
+            "name": "Veg Sandwich",
+            "price": 40,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1606813903244-6326ee2ed9f4?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 7,
+            "name": "Burger",
+            "price": 40,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 8,
+            "name": "Grilled Sandwich",
+            "price": 50,
+            "category": "Snacks",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 9,
+            "name": "Maggi",
+            "price": 35,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1603015561854-451046a64a9f?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 10,
+            "name": "Veg Maggi",
+            "price": 50,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1603015561854-451046a64a9f?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 41,
+            "name": "Veg Chaowmein",
+            "price": 60,
+            "category": "Chinese",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 42,
+            "name": "Shingapuri Chaomein",
+            "price": 80,
+            "category": "Chinese",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 43,
+            "name": "Hakka Chaomein",
+            "price": 80,
+            "category": "Chinese",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 44,
+            "name": "Manchurian Chaomein",
+            "price": 90,
+            "category": "Chinese",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 45,
+            "name": "Manchurian Fried Rice",
+            "price": 90,
+            "category": "Chinese",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 46,
+            "name": "Fried Rice",
+            "price": 70,
+            "category": "Chinese",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 47,
+            "name": "French Fries",
+            "price": 60,
+            "category": "Chinese",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 48,
+            "name": "Spring Roll (2 pc)",
+            "price": 50,
+            "category": "Chinese",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1544333346-7649520a0680?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 49,
+            "name": "Chilli Potato",
+            "price": 70,
+            "category": "Chinese",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 50,
+            "name": "Chilli Paneer",
+            "price": 100,
+            "category": "Chinese",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 20,
+            "name": "Chole Bhature",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 21,
+            "name": "Aloo Poori",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 22,
+            "name": "Idli Sambar",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 23,
+            "name": "Vada Sambar",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 24,
+            "name": "Masala Dosa",
+            "price": 60,
+            "category": "Breakfast (1)",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 25,
+            "name": "Paneer Dosa",
+            "price": 80,
+            "category": "Breakfast (1)",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 26,
+            "name": "Butter Masala Dosa",
+            "price": 70,
+            "category": "Breakfast (1)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 27,
+            "name": "Butter Paneer Dosa",
+            "price": 90,
+            "category": "Breakfast (1)",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 28,
+            "name": "Plain Dosa",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 29,
+            "name": "Uttapam",
+            "price": 70,
+            "category": "Breakfast (1)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 30,
+            "name": "Cheese Dosa",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 31,
+            "name": "Chole Chawal",
+            "price": 50,
+            "category": "Breakfast (1)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 32,
+            "name": "Rajma Chawal",
+            "price": 50,
+            "category": "Breakfast (2)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 33,
+            "name": "Kadi Chawal",
+            "price": 50,
+            "category": "Breakfast (2)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 34,
+            "name": "Aloo Paratha (2 pc)",
+            "price": 70,
+            "category": "Breakfast (2)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 35,
+            "name": "Aloo Pyaz Paratha (2 pc)",
+            "price": 70,
+            "category": "Breakfast (2)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 36,
+            "name": "Paneer Paratha (2 pc)",
+            "price": 90,
+            "category": "Breakfast (2)",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 37,
+            "name": "Paneer Pakoda",
+            "price": 40,
+            "category": "Breakfast (2)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 38,
+            "name": "Paneer Bread Pakoda",
+            "price": 40,
+            "category": "Breakfast (2)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 39,
+            "name": "Veg Rolls",
+            "price": 40,
+            "category": "Breakfast (2)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1544333346-7649520a0680?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 40,
+            "name": "Soya Roll",
+            "price": 40,
+            "category": "Breakfast (2)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1544333346-7649520a0680?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 11,
+            "name": "Tea",
+            "price": 10,
+            "category": "Drinks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 12,
+            "name": "Hot Coffee",
+            "price": 20,
+            "category": "Drinks",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 13,
+            "name": "Cold Coffee",
+            "price": 40,
+            "category": "Drinks",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 14,
+            "name": "Banana Shake",
+            "price": 40,
+            "category": "Drinks",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 15,
+            "name": "Oreo Shake",
+            "price": 40,
+            "category": "Drinks",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 16,
+            "name": "Mango Shake",
+            "price": 50,
+            "category": "Drinks",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 17,
+            "name": "Lassi",
+            "price": 40,
+            "category": "Drinks",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 18,
+            "name": "Ice Cream",
+            "price": 40,
+            "category": "Drinks",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 19,
+            "name": "Chocolate Shake",
+            "price": 40,
+            "category": "Drinks",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          }
+        ]
+      },
+      {
+        "id": "dtu-bistro",
+        "name": "Bistro",
+        "categories": [
+          "Coffee (Cold)",
+          "Shakes",
+          "Exotic Shakes",
+          "Coolers",
+          "Pizza",
+          "Grilled Sandwiches",
+          "Fries",
+          "Wraps",
+          "Pasta",
+          "Toast & Burgers",
+          "Desserts",
+          "Coffee (Hot)",
+          "Mojitos",
+          "Seasonal"
+        ],
+        "items": [
+          {
+            "id": 1001,
+            "name": "Ice Mocha [REG]",
+            "price": 100,
+            "category": "Coffee (Cold)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1002,
+            "name": "Ice Mocha [LARGE]",
+            "price": 150,
+            "category": "Coffee (Cold)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1003,
+            "name": "Cold Coffee [REG]",
+            "price": 100,
+            "category": "Coffee (Cold)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1004,
+            "name": "Cold Coffee [LARGE]",
+            "price": 150,
+            "category": "Coffee (Cold)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1005,
+            "name": "Iced Vietnamese [REG]",
+            "price": 100,
+            "category": "Coffee (Cold)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1006,
+            "name": "Iced Vietnamese [LARGE]",
+            "price": 150,
+            "category": "Coffee (Cold)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1007,
+            "name": "Hazelnut Cold [REG]",
+            "price": 130,
+            "category": "Coffee (Cold)",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1008,
+            "name": "Hazelnut Cold [LARGE]",
+            "price": 180,
+            "category": "Coffee (Cold)",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1009,
+            "name": "Caramel Frappe [REG]",
+            "price": 130,
+            "category": "Coffee (Cold)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1010,
+            "name": "Caramel Frappe [LARGE]",
+            "price": 180,
+            "category": "Coffee (Cold)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1011,
+            "name": "Irish Frappe [REG]",
+            "price": 130,
+            "category": "Coffee (Cold)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1012,
+            "name": "Irish Frappe [LARGE]",
+            "price": 180,
+            "category": "Coffee (Cold)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1013,
+            "name": "Nutella Frappe [REG]",
+            "price": 140,
+            "category": "Coffee (Cold)",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1014,
+            "name": "Nutella Frappe [LARGE]",
+            "price": 200,
+            "category": "Coffee (Cold)",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1015,
+            "name": "Tiramisu Frappe [REG]",
+            "price": 140,
+            "category": "Coffee (Cold)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1016,
+            "name": "Tiramisu Frappe [LARGE]",
+            "price": 200,
+            "category": "Coffee (Cold)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=300"
+          },
+          {
+            "id": 1017,
+            "name": "Vanilla [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1018,
+            "name": "Vanilla [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1019,
+            "name": "Chocolate [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1020,
+            "name": "Chocolate [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1021,
+            "name": "Strawberry [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1022,
+            "name": "Strawberry [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1023,
+            "name": "Butter Scotch [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1024,
+            "name": "Butter Scotch [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1025,
+            "name": "Mango [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1026,
+            "name": "Mango [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1027,
+            "name": "Tender Coconut [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1028,
+            "name": "Tender Coconut [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1029,
+            "name": "Sitaphal [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1030,
+            "name": "Sitaphal [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1031,
+            "name": "Anjeer [REG]",
+            "price": 100,
+            "category": "Shakes",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1032,
+            "name": "Anjeer [LARGE]",
+            "price": 150,
+            "category": "Shakes",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1033,
+            "name": "Oreo [REG]",
+            "price": 120,
+            "category": "Exotic Shakes",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1034,
+            "name": "Oreo [LARGE]",
+            "price": 170,
+            "category": "Exotic Shakes",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1035,
+            "name": "KitKat [REG]",
+            "price": 120,
+            "category": "Exotic Shakes",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1036,
+            "name": "KitKat [LARGE]",
+            "price": 170,
+            "category": "Exotic Shakes",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1037,
+            "name": "Brownie Cookie [REG]",
+            "price": 140,
+            "category": "Exotic Shakes",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1038,
+            "name": "Brownie Cookie [LARGE]",
+            "price": 200,
+            "category": "Exotic Shakes",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1039,
+            "name": "Ferrero Rocher [REG]",
+            "price": 150,
+            "category": "Exotic Shakes",
+            "rating": 4.9,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1040,
+            "name": "Ferrero Rocher [LARGE]",
+            "price": 220,
+            "category": "Exotic Shakes",
+            "rating": 4.9,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1041,
+            "name": "Nutella Crunch [REG]",
+            "price": 150,
+            "category": "Exotic Shakes",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1042,
+            "name": "Nutella Crunch [LARGE]",
+            "price": 220,
+            "category": "Exotic Shakes",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1043,
+            "name": "Classic Avocado [REG]",
+            "price": 150,
+            "category": "Exotic Shakes",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1044,
+            "name": "Classic Avocado [LARGE]",
+            "price": 220,
+            "category": "Exotic Shakes",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=300"
+          },
+          {
+            "id": 1045,
+            "name": "Ice Tea (Lemon/Peach) [REG]",
+            "price": 50,
+            "category": "Coolers",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1046,
+            "name": "Ice Tea (Lemon/Peach) [LARGE]",
+            "price": 80,
+            "category": "Coolers",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1047,
+            "name": "Watermelon/Blueberry/Strawberry [REG]",
+            "price": 60,
+            "category": "Coolers",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1048,
+            "name": "Watermelon/Blueberry/Strawberry [LARGE]",
+            "price": 90,
+            "category": "Coolers",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1049,
+            "name": "Fruit Beer [REG]",
+            "price": 60,
+            "category": "Coolers",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1050,
+            "name": "Fruit Beer [LARGE]",
+            "price": 90,
+            "category": "Coolers",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1051,
+            "name": "Blue Lagoon [REG]",
+            "price": 60,
+            "category": "Coolers",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1052,
+            "name": "Blue Lagoon [LARGE]",
+            "price": 90,
+            "category": "Coolers",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1053,
+            "name": "Hibiscus Ice Tea [REG]",
+            "price": 60,
+            "category": "Coolers",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1054,
+            "name": "Hibiscus Ice Tea [LARGE]",
+            "price": 90,
+            "category": "Coolers",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1055,
+            "name": "Fresh Lime Soda",
+            "price": 70,
+            "category": "Coolers",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1056,
+            "name": "Cheese Pizza [REG]",
+            "price": 120,
+            "category": "Pizza",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1057,
+            "name": "Cheese Pizza [LARGE]",
+            "price": 200,
+            "category": "Pizza",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1058,
+            "name": "Veg Pizza [REG]",
+            "price": 120,
+            "category": "Pizza",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1059,
+            "name": "Veg Pizza [LARGE]",
+            "price": 200,
+            "category": "Pizza",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1060,
+            "name": "Cheese N Corn [REG]",
+            "price": 120,
+            "category": "Pizza",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1061,
+            "name": "Cheese N Corn [LARGE]",
+            "price": 200,
+            "category": "Pizza",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1062,
+            "name": "Paneer Makhni [REG]",
+            "price": 150,
+            "category": "Pizza",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1063,
+            "name": "Paneer Makhni [LARGE]",
+            "price": 240,
+            "category": "Pizza",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?w=300"
+          },
+          {
+            "id": 1064,
+            "name": "Veg Grilled Sandwich",
+            "price": 140,
+            "category": "Grilled Sandwiches",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=300"
+          },
+          {
+            "id": 1065,
+            "name": "Cheese N Corn Sandwich",
+            "price": 150,
+            "category": "Grilled Sandwiches",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=300"
+          },
+          {
+            "id": 1066,
+            "name": "Paneer Makhni Sandwich",
+            "price": 160,
+            "category": "Grilled Sandwiches",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=300"
+          },
+          {
+            "id": 1067,
+            "name": "Salted / Peri Peri Fries",
+            "price": 150,
+            "category": "Fries",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=300"
+          },
+          {
+            "id": 1068,
+            "name": "Cheesy Fries",
+            "price": 180,
+            "category": "Fries",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=300"
+          },
+          {
+            "id": 1069,
+            "name": "Cheese Baked Fries",
+            "price": 200,
+            "category": "Fries",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=300"
+          },
+          {
+            "id": 1070,
+            "name": "Veg Wrap",
+            "price": 99,
+            "category": "Wraps",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1544333346-7649520a0680?w=300"
+          },
+          {
+            "id": 1071,
+            "name": "Paneer Wrap",
+            "price": 119,
+            "category": "Wraps",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1544333346-7649520a0680?w=300"
+          },
+          {
+            "id": 1072,
+            "name": "White Sauce Pasta",
+            "price": 150,
+            "category": "Pasta",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1645112481338-3014506af331?w=300"
+          },
+          {
+            "id": 1073,
+            "name": "Mix Sauce Pasta",
+            "price": 150,
+            "category": "Pasta",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1645112481338-3014506af331?w=300"
+          },
+          {
+            "id": 1074,
+            "name": "Mushroom Creme Pasta",
+            "price": 160,
+            "category": "Pasta",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1645112481338-3014506af331?w=300"
+          },
+          {
+            "id": 1075,
+            "name": "Baked Nachos",
+            "price": 110,
+            "category": "Toast & Burgers",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300"
+          },
+          {
+            "id": 1076,
+            "name": "Garlic Toast",
+            "price": 110,
+            "category": "Toast & Burgers",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=300"
+          },
+          {
+            "id": 1077,
+            "name": "Exotic Garlic Toast",
+            "price": 140,
+            "category": "Toast & Burgers",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=300"
+          },
+          {
+            "id": 1078,
+            "name": "Veg Burger",
+            "price": 60,
+            "category": "Toast & Burgers",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=300"
+          },
+          {
+            "id": 1079,
+            "name": "Paneer Burger",
+            "price": 90,
+            "category": "Toast & Burgers",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=300"
+          },
+          {
+            "id": 1080,
+            "name": "Hot Chocolate Fudge",
+            "price": 130,
+            "category": "Desserts",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300"
+          },
+          {
+            "id": 1081,
+            "name": "Brownie Fudge",
+            "price": 150,
+            "category": "Desserts",
+            "rating": 4.9,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300"
+          },
+          {
+            "id": 1082,
+            "name": "Hot Brownie",
+            "price": 100,
+            "category": "Desserts",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300"
+          },
+          {
+            "id": 1083,
+            "name": "Brownie with Ice-Cream",
+            "price": 130,
+            "category": "Desserts",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300"
+          },
+          {
+            "id": 1084,
+            "name": "Cappuccino",
+            "price": 80,
+            "category": "Coffee (Hot)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1085,
+            "name": "Hazelnut",
+            "price": 100,
+            "category": "Coffee (Hot)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1086,
+            "name": "White Mocha",
+            "price": 100,
+            "category": "Coffee (Hot)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1087,
+            "name": "Irish",
+            "price": 100,
+            "category": "Coffee (Hot)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1088,
+            "name": "Carmelo",
+            "price": 100,
+            "category": "Coffee (Hot)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1089,
+            "name": "Classic Mocha",
+            "price": 100,
+            "category": "Coffee (Hot)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1090,
+            "name": "Tiramisu",
+            "price": 100,
+            "category": "Coffee (Hot)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=300"
+          },
+          {
+            "id": 1091,
+            "name": "Classic Mint",
+            "price": 90,
+            "category": "Mojitos",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1092,
+            "name": "Orange",
+            "price": 90,
+            "category": "Mojitos",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1093,
+            "name": "Peach",
+            "price": 90,
+            "category": "Mojitos",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1094,
+            "name": "Green Apple",
+            "price": 90,
+            "category": "Mojitos",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1095,
+            "name": "Strawberry Mojito",
+            "price": 90,
+            "category": "Mojitos",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1096,
+            "name": "Watermelon Mojito",
+            "price": 110,
+            "category": "Mojitos",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300"
+          },
+          {
+            "id": 1097,
+            "name": "Hot Chocolate",
+            "price": 100,
+            "category": "Seasonal",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?w=300"
+          },
+          {
+            "id": 1098,
+            "name": "Belgium Hot Chocolate",
+            "price": 150,
+            "category": "Seasonal",
+            "rating": 4.9,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?w=300"
+          }
+        ]
+      },
+      {
+        "id": "dtu-dazzledine",
+        "name": "DazzleDine",
+        "categories": [
+          "Main Dishes",
+          "Snacks",
+          "Breakfast",
+          "Soups",
+          "Beverages"
+        ],
+        "items": [
+          {
+            "id": 201,
+            "name": "Veg Thali",
+            "price": 100,
+            "category": "Main Dishes",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 202,
+            "name": "Kadhi Rice",
+            "price": 60,
+            "category": "Main Dishes",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 203,
+            "name": "Pasta (White / Pink)",
+            "price": 100,
+            "category": "Main Dishes",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1645112481338-3014506af331?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 204,
+            "name": "Subway Sandwich",
+            "price": 110,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1606813903244-6326ee2ed9f4?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 205,
+            "name": "Pav Bhaji",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1606491956689-2ea8c536950e?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 206,
+            "name": "Cheese Maggi",
+            "price": 60,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1603015561854-451046a64a9f?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 207,
+            "name": "Peri Peri Fries",
+            "price": 60,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 208,
+            "name": "Aloo Parantha with Curd",
+            "price": 40,
+            "category": "Breakfast",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1626132646529-500637532537?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 209,
+            "name": "Vada Pav",
+            "price": 30,
+            "category": "Breakfast",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1606491956689-2ea8c536950e?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 210,
+            "name": "Tomato Soup",
+            "price": 100,
+            "category": "Soups",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 211,
+            "name": "Mango Shake",
+            "price": 70,
+            "category": "Beverages",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 212,
+            "name": "Kullad Chai",
+            "price": 20,
+            "category": "Beverages",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 213,
+            "name": "Rajma Rice",
+            "price": 60,
+            "category": "Main Dishes",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 214,
+            "name": "Chole Rice",
+            "price": 60,
+            "category": "Main Dishes",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 215,
+            "name": "Veg Grilled Sandwich",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 216,
+            "name": "Cheese & Corn Grilled Sandwich",
+            "price": 80,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 217,
+            "name": "Paneer Grilled Sandwich",
+            "price": 90,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 218,
+            "name": "Veg Maggi",
+            "price": 50,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1603015561854-451046a64a9f?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 219,
+            "name": "Veg Kathi Rolls",
+            "price": 90,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1544333346-7649520a0680?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 220,
+            "name": "Peri Peri Fries with Cheese Dip",
+            "price": 100,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 221,
+            "name": "French Fries",
+            "price": 60,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 222,
+            "name": "Bhel Puri",
+            "price": 50,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1606491956689-2ea8c536950e?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 223,
+            "name": "Bun Maska",
+            "price": 50,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1606491956689-2ea8c536950e?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 224,
+            "name": "Veg Burger",
+            "price": 60,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 225,
+            "name": "Cheese Burger",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 226,
+            "name": "Paneer Burger",
+            "price": 80,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 227,
+            "name": "Hot & Sour Soup",
+            "price": 100,
+            "category": "Soups",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 228,
+            "name": "Banana Shake",
+            "price": 60,
+            "category": "Beverages",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 229,
+            "name": "Chocolate Shake",
+            "price": 70,
+            "category": "Beverages",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 230,
+            "name": "Vanilla Milk Shake",
+            "price": 60,
+            "category": "Beverages",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 231,
+            "name": "Oreo Shake",
+            "price": 60,
+            "category": "Beverages",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 232,
+            "name": "Cold Coffee",
+            "price": 60,
+            "category": "Beverages",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 233,
+            "name": "Special Lassi",
+            "price": 50,
+            "category": "Beverages",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 234,
+            "name": "Hot Coffee",
+            "price": 30,
+            "category": "Beverages",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 235,
+            "name": "Virgin Mojito",
+            "price": 60,
+            "category": "Beverages",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 236,
+            "name": "Mango Lassi",
+            "price": 60,
+            "category": "Beverages",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          }
+        ]
+      },
+      {
+        "id": "dtu-dominos",
+        "name": "Dominos",
+        "categories": [
+          "NON-VEG",
+          "LUNCH FEAST",
+          "DESSERTS",
+          "BEVERAGES",
+          "GARLIC BREADS",
+          "DIPS",
+          "ZINGY PARCEL",
+          "TACO MEXICANA",
+          "BURGER PIZZA"
+        ],
+        "items": [
+          {
+            "id": 501,
+            "name": "Spicy Chicken Pops",
+            "price": 99,
+            "category": "NON-VEG",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1562967914-608f82629710?w=300"
+          },
+          {
+            "id": 502,
+            "name": "Spicy Chicken Bombs",
+            "price": 99,
+            "category": "NON-VEG",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1562967914-608f82629710?w=300"
+          },
+          {
+            "id": 503,
+            "name": "Juicy Boneless Chicken",
+            "price": 149,
+            "category": "NON-VEG",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=300"
+          },
+          {
+            "id": 504,
+            "name": "Grilled Wings (Southern Spice)",
+            "price": 169,
+            "category": "NON-VEG",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=300"
+          },
+          {
+            "id": 505,
+            "name": "Grilled Wings (Lemon Pepper)",
+            "price": 169,
+            "category": "NON-VEG",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=300"
+          },
+          {
+            "id": 506,
+            "name": "Garlic Cheesiken",
+            "price": 149,
+            "category": "NON-VEG",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300"
+          },
+          {
+            "id": 507,
+            "name": "Garlic Cheesiken Rice",
+            "price": 199,
+            "category": "NON-VEG",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=300"
+          },
+          {
+            "id": 508,
+            "name": "4 Course Pizza Meal",
+            "price": 99,
+            "category": "LUNCH FEAST",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300"
+          },
+          {
+            "id": 509,
+            "name": "Triple Chicken Rice Meal",
+            "price": 199,
+            "category": "LUNCH FEAST",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=300"
+          },
+          {
+            "id": 510,
+            "name": "Choco Bomb",
+            "price": 49,
+            "category": "DESSERTS",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300"
+          },
+          {
+            "id": 511,
+            "name": "Choco Lava Cake",
+            "price": 119,
+            "category": "DESSERTS",
+            "rating": 4.9,
+            "img": "https://images.unsplash.com/photo-1541944743827-e04bb645f946?w=300"
+          },
+          {
+            "id": 512,
+            "name": "Butterscotch Mousse Cake",
+            "price": 119,
+            "category": "DESSERTS",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=300"
+          },
+          {
+            "id": 513,
+            "name": "Red Velvet Lava Cake",
+            "price": 149,
+            "category": "DESSERTS",
+            "rating": 4.8,
+            "img": "https://images.unsplash.com/photo-1616031037011-087000171abe?w=300"
+          },
+          {
+            "id": 514,
+            "name": "Fountain Drinks (350 ml)",
+            "price": 65,
+            "category": "BEVERAGES",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1622483767028-3f66f34a50f4?w=300"
+          },
+          {
+            "id": 515,
+            "name": "Unlimited Coke",
+            "price": 75,
+            "category": "BEVERAGES",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=300"
+          },
+          {
+            "id": 516,
+            "name": "Garlic Breadsticks (Classic)",
+            "price": 119,
+            "category": "GARLIC BREADS",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=300"
+          },
+          {
+            "id": 517,
+            "name": "Garlic Breadsticks (Corn & Jalapeno)",
+            "price": 179,
+            "category": "GARLIC BREADS",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=300"
+          },
+          {
+            "id": 518,
+            "name": "Garlic Breadsticks (Paneer Tikka)",
+            "price": 179,
+            "category": "GARLIC BREADS",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?w=300"
+          },
+          {
+            "id": 519,
+            "name": "Cheesy Jalapeno Dip",
+            "price": 30,
+            "category": "DIPS",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1571115177098-24ec42ed2bb4?w=300"
+          },
+          {
+            "id": 520,
+            "name": "Peri Peri Dip",
+            "price": 39,
+            "category": "DIPS",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1571115177098-24ec42ed2bb4?w=300"
+          },
+          {
+            "id": 521,
+            "name": "Zingy Parcel Veg",
+            "price": 49,
+            "category": "ZINGY PARCEL",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?w=300"
+          },
+          {
+            "id": 522,
+            "name": "Zingy Parcel Chicken",
+            "price": 59,
+            "category": "ZINGY PARCEL",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?w=300"
+          },
+          {
+            "id": 523,
+            "name": "Single Taco Veg",
+            "price": 79,
+            "category": "TACO MEXICANA",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=300"
+          },
+          {
+            "id": 524,
+            "name": "Double Taco Chicken",
+            "price": 179,
+            "category": "TACO MEXICANA",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=300"
+          },
+          {
+            "id": 525,
+            "name": "Classic Veg Burger Pizza",
+            "price": 119,
+            "category": "BURGER PIZZA",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=300"
+          },
+          {
+            "id": 526,
+            "name": "Classic Non-Veg Burger Pizza",
+            "price": 159,
+            "category": "BURGER PIZZA",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=300"
+          }
+        ]
+      },
+      {
+        "id": "dtu-hims",
+        "name": "HIMS",
+        "categories": [
+          "HOT COFFEE",
+          "COLD COFFEE",
+          "ICED COFFEE",
+          "ICED TEA",
+          "MOCKTAILS",
+          "SUMMER BREEZE",
+          "SMOOTHIES",
+          "SATTU DRINKS",
+          "SHAKES"
+        ],
+        "items": [
+          {
+            "id": 3101,
+            "name": "Espresso Shot",
+            "price": 60,
+            "category": "HOT COFFEE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3102,
+            "name": "Americano",
+            "price": 80,
+            "category": "HOT COFFEE",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3103,
+            "name": "Cappuccino",
+            "price": 110,
+            "category": "HOT COFFEE",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3104,
+            "name": "Café Latte",
+            "price": 110,
+            "category": "HOT COFFEE",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3105,
+            "name": "Vanilla Café Latte",
+            "price": 120,
+            "category": "HOT COFFEE",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3106,
+            "name": "Hazelnut Café Latte",
+            "price": 130,
+            "category": "HOT COFFEE",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3107,
+            "name": "Caramel Café Latte",
+            "price": 130,
+            "category": "HOT COFFEE",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3108,
+            "name": "Café Mocha",
+            "price": 140,
+            "category": "HOT COFFEE",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3109,
+            "name": "Hot Chocolate",
+            "price": 140,
+            "category": "HOT COFFEE",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3110,
+            "name": "Cold Coffee",
+            "price": 130,
+            "category": "COLD COFFEE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3111,
+            "name": "Choco Frappe",
+            "price": 150,
+            "category": "COLD COFFEE",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3112,
+            "name": "Peanut Butter Frappe",
+            "price": 160,
+            "category": "COLD COFFEE",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3113,
+            "name": "Crunchy Hazelnut Frappe",
+            "price": 160,
+            "category": "COLD COFFEE",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3114,
+            "name": "Caramel Frappe",
+            "price": 160,
+            "category": "COLD COFFEE",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3115,
+            "name": "Tiramisu Frappe",
+            "price": 160,
+            "category": "COLD COFFEE",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3116,
+            "name": "Iced Americano",
+            "price": 100,
+            "category": "ICED COFFEE",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3117,
+            "name": "Iced Latte",
+            "price": 120,
+            "category": "ICED COFFEE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3118,
+            "name": "Iced Mocha",
+            "price": 140,
+            "category": "ICED COFFEE",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3119,
+            "name": "Iced Caramel Latte",
+            "price": 140,
+            "category": "ICED COFFEE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3120,
+            "name": "Iced Hazelnut Latte",
+            "price": 140,
+            "category": "ICED COFFEE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3121,
+            "name": "Iced Vanilla Latte",
+            "price": 140,
+            "category": "ICED COFFEE",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3122,
+            "name": "Iced Vietnamese",
+            "price": 150,
+            "category": "ICED COFFEE",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3123,
+            "name": "Iced Spanish",
+            "price": 150,
+            "category": "ICED COFFEE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3124,
+            "name": "Lemon Iced Tea",
+            "price": 80,
+            "category": "ICED TEA",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3125,
+            "name": "Peach-Apricot Tea",
+            "price": 80,
+            "category": "ICED TEA",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3126,
+            "name": "Lemon Strawberry Tea",
+            "price": 110,
+            "category": "ICED TEA",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3127,
+            "name": "Fresh Lime Soda",
+            "price": 80,
+            "category": "MOCKTAILS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3128,
+            "name": "Masala Lemonade",
+            "price": 80,
+            "category": "MOCKTAILS",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3129,
+            "name": "Virgin Mojito",
+            "price": 120,
+            "category": "MOCKTAILS",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3130,
+            "name": "Watermelon Mojito",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3131,
+            "name": "Kiwi Mojito",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3132,
+            "name": "Strawberry Daiquiri",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3133,
+            "name": "Passionfruit Mojito",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3134,
+            "name": "Blue Bubblegum",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3135,
+            "name": "Litchi Rose",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3136,
+            "name": "Chilli Guava",
+            "price": 130,
+            "category": "MOCKTAILS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3137,
+            "name": "Mango Lassi",
+            "price": 110,
+            "category": "SUMMER BREEZE",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3138,
+            "name": "Strawberry Lassi",
+            "price": 110,
+            "category": "SUMMER BREEZE",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3139,
+            "name": "Protein Shake",
+            "price": 160,
+            "category": "SMOOTHIES",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3140,
+            "name": "Mango Passion",
+            "price": 150,
+            "category": "SMOOTHIES",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3141,
+            "name": "Berry Banana",
+            "price": 150,
+            "category": "SMOOTHIES",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3142,
+            "name": "Khim Oats",
+            "price": 150,
+            "category": "SMOOTHIES",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3143,
+            "name": "Spiced Sattu",
+            "price": 70,
+            "category": "SATTU DRINKS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3144,
+            "name": "French Vanilla Peanut",
+            "price": 140,
+            "category": "SHAKES",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3145,
+            "name": "KitKat × Oreo Shake",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3146,
+            "name": "Belgian Chocolate",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3147,
+            "name": "Choco Banana",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3148,
+            "name": "Tiramisu Shake",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3149,
+            "name": "Blueberry Cheesecake",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3150,
+            "name": "Pina Colada Shake",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3151,
+            "name": "Strawberry Cheesecake",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3152,
+            "name": "Oreo Cheesecake",
+            "price": 150,
+            "category": "SHAKES",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          }
+        ]
+      },
+
+      {
+        "id": "dtu-deltech",
+        "name": "Deltech",
+        "categories": [
+          "Main Course",
+          "Snacks",
+          "Sides",
+          "Beverages",
+          "Desserts"
+        ],
+        "items": [
+          {
+            "id": 5001,
+            "name": "Deltech Special Thali",
+            "price": 120,
+            "category": "Main Course",
+            "rating": 4.4,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5002,
+            "name": "Paneer Butter Masala",
+            "price": 140,
+            "category": "Main Course",
+            "rating": 4.5,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5003,
+            "name": "Dal Makhani",
+            "price": 110,
+            "category": "Main Course",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5004,
+            "name": "Chole Bhature (Single)",
+            "price": 60,
+            "category": "Main Course",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5005,
+            "name": "Rajma Chawal",
+            "price": 90,
+            "category": "Main Course",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5006,
+            "name": "Masala Kulcha",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5007,
+            "name": "Aloo Paratha (2 pc)",
+            "price": 80,
+            "category": "Breakfast",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5008,
+            "name": "Schezwan Noodles",
+            "price": 100,
+            "category": "Main Course",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5009,
+            "name": "Veg Fried Rice",
+            "price": 90,
+            "category": "Main Course",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5010,
+            "name": "Veg Manchurian",
+            "price": 110,
+            "category": "Main Course",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5011,
+            "name": "Paneer Tikka (4 pc)",
+            "price": 130,
+            "category": "Sides",
+            "rating": 4.5,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5012,
+            "name": "Spring Rolls (2 pc)",
+            "price": 60,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5013,
+            "name": "French Fries",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5014,
+            "name": "Chat Papdi",
+            "price": 50,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5015,
+            "name": "Veg Burger",
+            "price": 80,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5016,
+            "name": "Grilled Sandwich",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5017,
+            "name": "Paneer Sandwich",
+            "price": 90,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5018,
+            "name": "Maggi (Plain)",
+            "price": 40,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5019,
+            "name": "Cheese Maggi",
+            "price": 70,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5020,
+            "name": "Masala Papad",
+            "price": 30,
+            "category": "Sides",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5021,
+            "name": "Samosa (2 pc)",
+            "price": 30,
+            "category": "Snacks",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5022,
+            "name": "Paneer Roll",
+            "price": 80,
+            "category": "Snacks",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5023,
+            "name": "Veg Kathi Roll",
+            "price": 90,
+            "category": "Snacks",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5024,
+            "name": "Hakka Noodles (Veg)",
+            "price": 95,
+            "category": "Main Course",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5025,
+            "name": "Manchurian Gravy",
+            "price": 110,
+            "category": "Main Course",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5026,
+            "name": "Veg Cutlet (2 pc)",
+            "price": 60,
+            "category": "Snacks",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5027,
+            "name": "Cold Coffee",
+            "price": 70,
+            "category": "Beverages",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5028,
+            "name": "Hot Coffee",
+            "price": 30,
+            "category": "Beverages",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5029,
+            "name": "Lassi (Sweet)",
+            "price": 50,
+            "category": "Beverages",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5030,
+            "name": "Mango Shake",
+            "price": 80,
+            "category": "Beverages",
+            "rating": 4.4,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5031,
+            "name": "Rasam",
+            "price": 40,
+            "category": "Sides",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5032,
+            "name": "Curd",
+            "price": 20,
+            "category": "Sides",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5033,
+            "name": "Gulab Jamun (2 pc)",
+            "price": 40,
+            "category": "Desserts",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5034,
+            "name": "Rasgulla (2 pc)",
+            "price": 40,
+            "category": "Desserts",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5035,
+            "name": "Ice Cream Scoop",
+            "price": 40,
+            "category": "Desserts",
+            "rating": 4.1,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5036,
+            "name": "Cold Drink (Can)",
+            "price": 40,
+            "category": "Beverages",
+            "rating": 4.0,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5037,
+            "name": "Chocolate Brownie",
+            "price": 60,
+            "category": "Desserts",
+            "rating": 4.3,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5038,
+            "name": "Veg Platter (4 pcs)",
+            "price": 150,
+            "category": "Main Course",
+            "rating": 4.2,
+            "img": "places/deltech.jpeg"
+          },
+          {
+            "id": 5039,
+            "name": "Combo Meal (Veg)",
+            "price": 160,
+            "category": "Main Course",
+            "rating": 4.4,
+            "img": "places/deltech.jpeg"
+          }
+        ]
+      },
+
+      {
+        "id": "dtu-juicecorner",
+        "name": "Juice",
+        "categories": [
+          "JUICES (Medium / Large / X-Large / Jumbo)",
+          "SHAKES (Medium / Large / X-Large / Jumbo)",
+          "OTHERS"
+        ],
+        "items": [
+          {
+            "id": 3001,
+            "name": "Mosambi Juice (M)",
+            "price": 30,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3002,
+            "name": "Mosambi Juice (L)",
+            "price": 40,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3003,
+            "name": "Mosambi Juice (XL)",
+            "price": 50,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3004,
+            "name": "Mosambi Juice (Jumbo)",
+            "price": 70,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3005,
+            "name": "Mix Juice (M)",
+            "price": 30,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3006,
+            "name": "Mix Juice (L)",
+            "price": 40,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3007,
+            "name": "Mix Juice (XL)",
+            "price": 50,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3008,
+            "name": "Mix Juice (Jumbo)",
+            "price": 70,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3009,
+            "name": "Carrot Juice (M)",
+            "price": 30,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3010,
+            "name": "Carrot Juice (L)",
+            "price": 40,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3011,
+            "name": "Carrot Juice (XL)",
+            "price": 50,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3012,
+            "name": "Carrot Juice (Jumbo)",
+            "price": 70,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3013,
+            "name": "Pineapple Juice (M)",
+            "price": 30,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3014,
+            "name": "Pineapple Juice (L)",
+            "price": 40,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3015,
+            "name": "Pineapple Juice (XL)",
+            "price": 50,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3016,
+            "name": "Pineapple Juice (Jumbo)",
+            "price": 70,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3017,
+            "name": "Orange Juice (M)",
+            "price": 30,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3018,
+            "name": "Orange Juice (L)",
+            "price": 40,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3019,
+            "name": "Orange Juice (XL)",
+            "price": 50,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3020,
+            "name": "Orange Juice (Jumbo)",
+            "price": 70,
+            "category": "JUICES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3021,
+            "name": "Banana Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3022,
+            "name": "Banana Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3023,
+            "name": "Banana Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3024,
+            "name": "Banana Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3025,
+            "name": "Mango Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3026,
+            "name": "Mango Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3027,
+            "name": "Mango Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3028,
+            "name": "Mango Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3029,
+            "name": "Chikku Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3030,
+            "name": "Chikku Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3031,
+            "name": "Chikku Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3032,
+            "name": "Chikku Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3033,
+            "name": "Papaya Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3034,
+            "name": "Papaya Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3035,
+            "name": "Papaya Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3036,
+            "name": "Papaya Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3037,
+            "name": "Chocolate Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3038,
+            "name": "Chocolate Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3039,
+            "name": "Chocolate Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3040,
+            "name": "Chocolate Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3041,
+            "name": "Vanilla Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3042,
+            "name": "Vanilla Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3043,
+            "name": "Vanilla Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3044,
+            "name": "Vanilla Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3045,
+            "name": "Strawberry Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3046,
+            "name": "Strawberry Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3047,
+            "name": "Strawberry Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3048,
+            "name": "Strawberry Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3049,
+            "name": "Butter Scotch Shake (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3050,
+            "name": "Butter Scotch Shake (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3051,
+            "name": "Butter Scotch Shake (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3052,
+            "name": "Butter Scotch Shake (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3053,
+            "name": "Peanut Butter Shake (M)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.4,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3054,
+            "name": "Peanut Butter Shake (L)",
+            "price": 80,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3055,
+            "name": "Peanut Butter Shake (XL)",
+            "price": 100,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3056,
+            "name": "Peanut Butter Shake (Jumbo)",
+            "price": 120,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3057,
+            "name": "Cold Coffee (M)",
+            "price": 40,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3058,
+            "name": "Cold Coffee (L)",
+            "price": 50,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3059,
+            "name": "Cold Coffee (XL)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3060,
+            "name": "Cold Coffee (Jumbo)",
+            "price": 70,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3061,
+            "name": "Kit-Kat Shake (M)",
+            "price": 60,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3062,
+            "name": "Kit-Kat Shake (L)",
+            "price": 80,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.6,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3063,
+            "name": "Kit-Kat Shake (XL)",
+            "price": 100,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3064,
+            "name": "Kit-Kat Shake (Jumbo)",
+            "price": 120,
+            "category": "SHAKES (Medium / Large / X-Large / Jumbo)",
+            "rating": 4.7,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3065,
+            "name": "Lassi (M)",
+            "price": 30,
+            "category": "OTHERS",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3066,
+            "name": "Lassi (L)",
+            "price": 40,
+            "category": "OTHERS",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3067,
+            "name": "Lassi (XL)",
+            "price": 50,
+            "category": "OTHERS",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3068,
+            "name": "Lemon Soda (M)",
+            "price": 30,
+            "category": "OTHERS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3069,
+            "name": "Lemon Soda (L)",
+            "price": 40,
+            "category": "OTHERS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3070,
+            "name": "Lemon Soda (XL)",
+            "price": 50,
+            "category": "OTHERS",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1544787210-2211d7c329d7?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3071,
+            "name": "Fruits Chaat",
+            "price": 50,
+            "category": "OTHERS",
+            "rating": 4.2,
+            "img": "https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3072,
+            "name": "Khajur Shake (M)",
+            "price": 40,
+            "category": "OTHERS",
+            "rating": 4.0,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          },
+          {
+            "id": 3073,
+            "name": "Khajur Shake (L)",
+            "price": 50,
+            "category": "OTHERS",
+            "rating": 4.1,
+            "img": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=300"
+          }
+        ]
+      },
+      {
+        "id": "dtu-raydee",
+        "name": "Reddy",
+        "categories": [
+          "SNACKS",
+          "MAGGI",
+          "FRIES",
+          "BURGERS",
+          "SANDWICHES",
+          "BEVERAGES"
+        ],
+        "items": [
+          {
+            "id": 4001,
+            "name": "Veg Burger",
+            "price": 50,
+            "category": "BURGERS",
+            "rating": 4.2,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4002,
+            "name": "Mexican Burger",
+            "price": 70,
+            "category": "BURGERS",
+            "rating": 4.4,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4003,
+            "name": "Raydee Special Double Patty Burger",
+            "price": 80,
+            "category": "BURGERS",
+            "rating": 4.7,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4004,
+            "name": "Paneer Crunch Burger",
+            "price": 90,
+            "category": "BURGERS",
+            "rating": 4.6,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4005,
+            "name": "Veg Loaded Sandwich",
+            "price": 80,
+            "category": "SANDWICHES",
+            "rating": 4.3,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4006,
+            "name": "Cheese Sandwich",
+            "price": 110,
+            "category": "SANDWICHES",
+            "rating": 4.5,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4007,
+            "name": "Aloo Sandwich",
+            "price": 50,
+            "category": "SANDWICHES",
+            "rating": 4.1,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4008,
+            "name": "Salted Fries",
+            "price": 70,
+            "category": "FRIES",
+            "rating": 4.2,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4009,
+            "name": "Peri Peri Fries",
+            "price": 70,
+            "category": "FRIES",
+            "rating": 4.4,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4010,
+            "name": "Cheesy Fries",
+            "price": 90,
+            "category": "FRIES",
+            "rating": 4.6,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4011,
+            "name": "Plain Maggi",
+            "price": 40,
+            "category": "MAGGI",
+            "rating": 4.0,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4012,
+            "name": "Veg Maggi",
+            "price": 50,
+            "category": "MAGGI",
+            "rating": 4.3,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4013,
+            "name": "Cheese Maggi",
+            "price": 80,
+            "category": "MAGGI",
+            "rating": 4.5,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4014,
+            "name": "Butter Toast",
+            "price": 20,
+            "category": "SNACKS",
+            "rating": 4.2,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4015,
+            "name": "Cold Coffee",
+            "price": 60,
+            "category": "BEVERAGES",
+            "rating": 4.5,
+            "img": "reddy.jpeg"
+          },
+          {
+            "id": 4016,
+            "name": "Masala Tea",
+            "price": 15,
+            "category": "BEVERAGES",
+            "rating": 4.8,
+            "img": "reddy.jpeg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nsut",
+    "collegeName": "Netaji Subhas University of Technology",
+    "venues": [
+      {
+        "id": "nsut-zaza",
+        "name": "Zaza Cafe",
+        "categories": ["Pizza", "Pasta", "Drinks"],
+        "items": [
+          {
+            "id": 201,
+            "name": "Margherita Pizza",
+            "price": 120,
+            "category": "Pizza",
+            "rating": 4.5,
+            "img": "https://images.unsplash.com/photo-1574071318508-1cdbad80ad38?auto=format&fit=crop&w=300"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iiitd",
+    "collegeName": "IIIT Delhi",
+    "venues": [
+      {
+        "id": "iiitd-staff-canteen",
+        "name": "Staff Canteen",
+        "categories": ["North Indian", "South Indian"],
+        "items": [
+          {
+            "id": 301,
+            "name": "Thali",
+            "price": 80,
+            "category": "North Indian",
+            "rating": 4.3,
+            "img": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=300"
+          }
+        ]
+      }
+    ]
+  }
+]
